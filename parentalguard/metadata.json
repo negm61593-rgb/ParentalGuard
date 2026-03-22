@@ -1,0 +1,5 @@
+{
+  "name": "ParentalGuard",
+  "description": "A comprehensive and 100% free parental control monitoring dashboard for child safety and digital wellbeing.",
+  "requestFramePermissions": ["geolocation"]
+}
